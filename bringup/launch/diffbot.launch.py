@@ -33,6 +33,9 @@ def generate_launch_description():
         package="controller_manager",
         executable="ros2_control_node",
         parameters=[robot_description, robot_controllers],
+    #    remappings=[
+     #       ("/diffbot_base_controller/cmd_vel_unstamped", "/cmd_vel"),
+      #  ],
         output="both"
     )
     robot_state_pub_node = Node(
